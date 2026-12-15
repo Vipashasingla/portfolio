@@ -18,6 +18,8 @@
   --cwm-tint:  #EDF2FF;
   --nykaa:     #FC2779;
   --nykaa-tint:#FDEBF1;
+  --blinkit:   #0C831F;
+  --blinkit-tint:#E2F2E4;
 
   --maxw: 1120px;
   --gut: clamp(22px, 5vw, 72px);
